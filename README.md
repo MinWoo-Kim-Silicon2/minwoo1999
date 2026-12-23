@@ -108,8 +108,6 @@ I strive to deeply understand both technology and product context to build meani
  
 * advanced java
 
-### CONTACT
-- Email: 
 
 
 <br><br>
